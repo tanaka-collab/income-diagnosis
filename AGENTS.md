@@ -27,3 +27,9 @@
 - コード変更は通常、別ブランチのDraft PRにまとめる。未実施のテストを成功と書かない。
 - 履歴書き換え・既存作業の破棄、無制限の再試行をしない。
 - APIキーはこの運用のためには作成・登録しない。
+
+## Mandatory storage priority (all AI agents)
+- Use authorized GitHub writes and storage as the authoritative record whenever suitable; prioritize GitHub over persistent local copies. Never upload secrets, personal data, restricted material, or unauthorized content.
+- On the user's Windows device, D: is only for necessary local execution, temporary work, or material that cannot be stored on GitHub. Use the approved D: workspace and avoid duplicate persistent copies.
+- New agent-controlled writes to the user's C: drive, including fallback, recovery, caches and checkpoints, are prohibited. Stop the affected operation if compliance is impossible; do not assume exceptions. Separate explicit user authorization is required for any exception. Cloud workspace storage is not the user's C: drive.
+- Propagate this rule to ChatGPT, Work, Codex Local/Cloud, goals, automation and delegated instructions. Check resolved destinations and storage priority before writing; report verification and limitations. Preserve existing approval, privacy, security, branch and deployment restrictions.
